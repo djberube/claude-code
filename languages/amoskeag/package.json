@@ -1,0 +1,42 @@
+{
+  "name": "@durable/compiler",
+  "version": "1.0.0",
+  "description": "A durable component compiler for framework-agnostic components",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "dcc": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "cli": "node dist/cli/index.js"
+  },
+  "keywords": [
+    "compiler",
+    "components",
+    "framework-agnostic",
+    "react",
+    "vue",
+    "solid",
+    "svelte",
+    "web-components"
+  ],
+  "author": "Durable Programming",
+  "license": "MIT",
+  "dependencies": {
+    "acorn": "^8.11.3",
+    "acorn-walk": "^8.3.2",
+    "commander": "^11.1.0",
+    "css-tree": "^2.3.1",
+    "magic-string": "^0.30.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3"
+  },
+  "optionalDependencies": {
+    "unocss": "^0.58.0"
+  }
+}
